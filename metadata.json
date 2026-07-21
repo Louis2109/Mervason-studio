@@ -1,0 +1,6 @@
+{
+  "name": "Mervason",
+  "description": "Plateforme e-commerce multi-vendeurs MVP mobile-first avec commande directe par WhatsApp pour une livraison ultra-rapide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
